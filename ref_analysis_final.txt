@@ -1,0 +1,64 @@
+Total Slides: 19
+
+--- SLIDE 1 ---
+Slide Size: 13.33 x 7.5
+[Picture 1] Type: PICTURE (13) | Pos: (0.0, 0.0) | Size: (13.33, 7.5) | Fill: None
+[Rectangle 2] Type: AUTO_SHAPE (1) | Pos: (-0.0, 0.0) | Size: (13.33, 7.5) | Fill: RGB(1E293B) | Text:  | Font: None | Size: N/A | Color: N/A
+[TextBox 3] Type: TEXT_BOX (17) | Pos: (0.8, 0.0) | Size: (11.33, 1.2) | Fill: None | Text: 🚀 Placement-Focused EmployabilityTraining Plan | Font: None | Size: 60.0 | Color: FFFFFF
+[TextBox 4] Type: TEXT_BOX (17) | Pos: (1.0, 3.47) | Size: (11.33, 2.0) | Fill: None | Text: Target: PGDM Students – ABS🎯 Objective: Improve professionalism, employability & outcomesCoverage: | Font: None | Size: 32.0 | Color: 06B6D4
+[TextBox 5] Type: TEXT_BOX (17) | Pos: (1.0, 6.33) | Size: (11.33, 0.6) | Fill: None | Text: Approach: Beyond PDCC – Applied, Strategic & Industry-Aligned | Font: None | Size: 24.0 | Color: FFFFFF
+
+--- SLIDE 2 ---
+Slide Size: 13.33 x 7.5
+[Rectangle 1] Type: AUTO_SHAPE (1) | Pos: (0.0, 0.0) | Size: (13.33, 1.2) | Fill: RGB(6366F1) | Text:  | Font: None | Size: N/A | Color: N/A
+[TextBox 2] Type: TEXT_BOX (17) | Pos: (0.5, 0.3) | Size: (12.0, 0.7) | Fill: None | Text: 🎯 Why This Intervention? | Font: None | Size: 44.0 | Color: FFFFFF
+[Rounded Rectangle 3] Type: AUTO_SHAPE (1) | Pos: (1.0, 1.8) | Size: (11.3, 5.0) | Fill: RGB(FFFFFF) | Text:  | Font: None | Size: N/A | Color: N/A
+[Oval 4] Type: AUTO_SHAPE (1) | Pos: (1.2, 2.0) | Size: (0.8, 0.8) | Fill: RGB(6366F1) | Text:  | Font: None | Size: N/A | Color: N/A
+[TextBox 5] Type: TEXT_BOX (17) | Pos: (1.2, 2.05) | Size: (0.8, 0.8) | Fill: None | Text: 💡 | Font: None | Size: 28.0 | Color: FFFFFF
+[TextBox 6] Type: TEXT_BOX (17) | Pos: (2.15, 1.95) | Size: (10.0, 0.6) | Fill: None | Text: Strategic Rationale | Font: None | Size: 28.0 | Color: 6366F1
+[TextBox 7] Type: TEXT_BOX (17) | Pos: (1.35, 2.9) | Size: (10.6, 3.7) | Fill: None | Text: 📋 PDCC covers basic employability skills🤝 Recruiters expect professionalism & maturity💎 Top B-scho | Font: None | Size: 22.0 | Color: 1E293B
+
+--- SLIDE 3 ---
+Slide Size: 13.33 x 7.5
+[Rectangle 1] Type: AUTO_SHAPE (1) | Pos: (0.0, 0.0) | Size: (13.33, 1.2) | Fill: RGB(6366F1) | Text:  | Font: None | Size: N/A | Color: N/A
+[TextBox 2] Type: TEXT_BOX (17) | Pos: (0.5, 0.3) | Size: (12.0, 0.7) | Fill: None | Text: 🏗️ Program Design Overview | Font: None | Size: 44.0 | Color: FFFFFF
+[Rounded Rectangle 3] Type: AUTO_SHAPE (1) | Pos: (0.5, 1.8) | Size: (6.0, 5.0) | Fill: RGB(FFFFFF) | Text:  | Font: None | Size: N/A | Color: N/A
+[Oval 4] Type: AUTO_SHAPE (1) | Pos: (0.7, 2.0) | Size: (0.8, 0.8) | Fill: RGB(8B5CF6) | Text:  | Font: None | Size: N/A | Color: N/A
+[TextBox 5] Type: TEXT_BOX (17) | Pos: (0.7, 2.05) | Size: (0.8, 0.8) | Fill: None | Text: 📅 | Font: None | Size: 28.0 | Color: FFFFFF
+[TextBox 6] Type: TEXT_BOX (17) | Pos: (1.65, 1.95) | Size: (4.7, 0.6) | Fill: None | Text: Structure | Font: None | Size: 28.0 | Color: 8B5CF6
+[TextBox 7] Type: TEXT_BOX (17) | Pos: (0.85, 2.9) | Size: (5.3, 3.7) | Fill: None | Text: Semester 1: Professional FoundationSemester 2: Placement Strategy & Simulations | Font: None | Size: 22.0 | Color: 1E293B
+[Rounded Rectangle 8] Type: AUTO_SHAPE (1) | Pos: (6.8, 1.8) | Size: (6.0, 5.0) | Fill: RGB(FFFFFF) | Text:  | Font: None | Size: N/A | Color: N/A
+[Oval 9] Type: AUTO_SHAPE (1) | Pos: (7.0, 2.0) | Size: (0.8, 0.8) | Fill: RGB(06B6D4) | Text:  | Font: None | Size: N/A | Color: N/A
+[TextBox 10] Type: TEXT_BOX (17) | Pos: (7.0, 2.05) | Size: (0.8, 0.8) | Fill: None | Text: ⚙️ | Font: None | Size: 28.0 | Color: FFFFFF
+[TextBox 11] Type: TEXT_BOX (17) | Pos: (7.95, 1.95) | Size: (4.7, 0.6) | Fill: None | Text: Approach | Font: None | Size: 28.0 | Color: 06B6D4
+[TextBox 12] Type: TEXT_BOX (17) | Pos: (7.15, 2.9) | Size: (5.3, 3.7) | Fill: None | Text: • Parallel to academics & PDCC• Experiential & Outcome-driven | Font: None | Size: 22.0 | Color: 1E293B
+
+--- SLIDE 4 ---
+Slide Size: 13.33 x 7.5
+[Rectangle 1] Type: AUTO_SHAPE (1) | Pos: (0.0, 0.0) | Size: (13.33, 1.2) | Fill: RGB(8B5CF6) | Text:  | Font: None | Size: N/A | Color: N/A
+[TextBox 2] Type: TEXT_BOX (17) | Pos: (0.5, 0.3) | Size: (12.0, 0.7) | Fill: None | Text: 🏁 Semester 1 – Overall Objective | Font: None | Size: 44.0 | Color: FFFFFF
+[Rounded Rectangle 3] Type: AUTO_SHAPE (1) | Pos: (1.0, 1.8) | Size: (11.3, 5.0) | Fill: RGB(FFFFFF) | Text:  | Font: None | Size: N/A | Color: N/A
+[Oval 4] Type: AUTO_SHAPE (1) | Pos: (1.2, 2.0) | Size: (0.8, 0.8) | Fill: RGB(8B5CF6) | Text:  | Font: None | Size: N/A | Color: N/A
+[TextBox 5] Type: TEXT_BOX (17) | Pos: (1.2, 2.05) | Size: (0.8, 0.8) | Fill: None | Text: 🎯 | Font: None | Size: 28.0 | Color: FFFFFF
+[TextBox 6] Type: TEXT_BOX (17) | Pos: (2.15, 1.95) | Size: (10.0, 0.6) | Fill: None | Text: Goal | Font: None | Size: 28.0 | Color: 8B5CF6
+[TextBox 7] Type: TEXT_BOX (17) | Pos: (1.35, 2.9) | Size: (10.6, 3.7) | Fill: None | Text: ✨ Build professional identity & maturity⚓ Anchor students into professional behavior🧠 Prepare stud | Font: None | Size: 22.0 | Color: 1E293B
+
+--- SLIDE 5 ---
+Slide Size: 13.33 x 7.5
+[Rectangle 1] Type: AUTO_SHAPE (1) | Pos: (0.0, 0.0) | Size: (13.33, 1.2) | Fill: RGB(8B5CF6) | Text:  | Font: None | Size: N/A | Color: N/A
+[TextBox 2] Type: TEXT_BOX (17) | Pos: (0.5, 0.3) | Size: (12.0, 0.7) | Fill: None | Text: 🔍 SEM 1 – Module 1: Identity & Direction | Font: None | Size: 44.0 | Color: FFFFFF
+[Rounded Rectangle 3] Type: AUTO_SHAPE (1) | Pos: (0.3, 1.5) | Size: (4.2, 5.5) | Fill: RGB(FFFFFF) | Text:  | Font: None | Size: N/A | Color: N/A
+[Oval 4] Type: AUTO_SHAPE (1) | Pos: (0.5, 1.7) | Size: (0.8, 0.8) | Fill: RGB(8B5CF6) | Text:  | Font: None | Size: N/A | Color: N/A
+[TextBox 5] Type: TEXT_BOX (17) | Pos: (0.5, 1.75) | Size: (0.8, 0.8) | Fill: None | Text: 📂 | Font: None | Size: 28.0 | Color: FFFFFF
+[TextBox 6] Type: TEXT_BOX (17) | Pos: (1.45, 1.65) | Size: (2.9, 0.6) | Fill: None | Text: Topics | Font: None | Size: 28.0 | Color: 8B5CF6
+[TextBox 7] Type: TEXT_BOX (17) | Pos: (0.65, 2.6) | Size: (3.5, 4.2) | Fill: None | Text: 👤 Self-discovery & profiling📍 Career direction & role clarity🧠 Professional mindset & habits | Font: None | Size: 22.0 | Color: 1E293B
+[Rounded Rectangle 8] Type: AUTO_SHAPE (1) | Pos: (4.6, 1.5) | Size: (4.0, 5.5) | Fill: RGB(FFFFFF) | Text:  | Font: None | Size: N/A | Color: N/A
+[Oval 9] Type: AUTO_SHAPE (1) | Pos: (4.8, 1.7) | Size: (0.8, 0.8) | Fill: RGB(F59E0B) | Text:  | Font: None | Size: N/A | Color: N/A
+[TextBox 10] Type: TEXT_BOX (17) | Pos: (4.8, 1.75) | Size: (0.8, 0.8) | Fill: None | Text: 🛠️ | Font: None | Size: 28.0 | Color: FFFFFF
+[TextBox 11] Type: TEXT_BOX (17) | Pos: (5.75, 1.65) | Size: (2.7, 0.6) | Fill: None | Text: How | Font: None | Size: 28.0 | Color: F59E0B
+[TextBox 12] Type: TEXT_BOX (17) | Pos: (4.95, 2.6) | Size: (3.3, 4.2) | Fill: None | Text: 📊 Assessments & mentoring🎨 Career storyboarding | Font: None | Size: 22.0 | Color: 1E293B
+[Rounded Rectangle 13] Type: AUTO_SHAPE (1) | Pos: (8.7, 1.5) | Size: (4.2, 5.5) | Fill: RGB(FFFFFF) | Text:  | Font: None | Size: N/A | Color: N/A
+[Oval 14] Type: AUTO_SHAPE (1) | Pos: (8.9, 1.7) | Size: (0.8, 0.8) | Fill: RGB(10B981) | Text:  | Font: None | Size: N/A | Color: N/A
+[TextBox 15] Type: TEXT_BOX (17) | Pos: (8.9, 1.75) | Size: (0.8, 0.8) | Fill: None | Text: ✅ | Font: None | Size: 28.0 | Color: FFFFFF
+[TextBox 16] Type: TEXT_BOX (17) | Pos: (9.85, 1.65) | Size: (2.9, 0.6) | Fill: None | Text: Outcome | Font: None | Size: 28.0 | Color: 10B981
+[TextBox 17] Type: TEXT_BOX (17) | Pos: (9.05, 2.6) | Size: (3.5, 4.2) | Fill: None | Text: 🎯 Career clarity & Confidence | Font: None | Size: 22.0 | Color: 1E293B

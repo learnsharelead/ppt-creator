@@ -1,0 +1,42 @@
+# AI-Powered PowerPoint Generator - Dependencies
+# Core AI
+google-generativeai>=0.8.0
+
+# PowerPoint Creation
+python-pptx>=0.6.21
+
+# GUI Framework
+customtkinter>=5.2.0
+Pillow>=10.0.0
+
+# Web Interface
+streamlit>=1.30.0
+
+# Charts and Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+
+# Data Handling
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Utilities
+requests>=2.31.0
+python-dotenv>=1.0.0
+cryptography>=41.0.0
+
+# Icons and Assets
+cairosvg>=2.7.0
+
+# Document Conversion
+pymupdf>=1.23.0
+python-docx>=1.1.0
+pdfplumber>=0.10.0
+
+# Web Scraping
+beautifulsoup4>=4.12.0
+
+# Text-to-Speech
+gtts>=2.4.0
+pyttsx3>=2.90

@@ -1,0 +1,28 @@
+Loading Reference...
+Loading Generated...
+
+--- REF SLIDE 1 ---
+[0] Picture | Pos: (0.0, 0.0) | Size: (13.33, 7.5)
+[1] AUTO_SHAPE (1) | Pos: (-0.0, 0.0) | Size: (13.33, 7.5) | Fill: RGB(1E293B) | Text:  | 
+[2] TEXT_BOX (17) | Pos: (0.8, 0.0) | Size: (11.33, 1.2) | Fill: None | Text: 🚀 Placement-Focused EmployabilityTraining Plan | Font: None, Size: 60.0, Color: FFFFFF
+[3] TEXT_BOX (17) | Pos: (1.0, 3.47) | Size: (11.33, 2.0) | Fill: None | Text: Target: PGDM Students – ABS🎯 Objective: Improve p | Font: None, Size: 32.0, Color: 06B6D4
+[4] TEXT_BOX (17) | Pos: (1.0, 6.33) | Size: (11.33, 0.6) | Fill: None | Text: Approach: Beyond PDCC – Applied, Strategic & Indus | Font: None, Size: 24.0, Color: FFFFFF
+
+--- GEN SLIDE 1 ---
+[0] AUTO_SHAPE (1) | Pos: (0.0, 0.0) | Size: (10.0, 1.2) | Fill: RGB(1E293B) | Text:  | 
+[1] PLACEHOLDER (14) | Pos: (0.6, 0.15) | Size: (8.8, 0.9) | Fill: None | Text: 🚀 Placement-Focused Employability Training Plan 🔮P | Font: Segoe UI Semibold, Size: 32.0, Color: FFFFFF
+[2] PLACEHOLDER (14) | Pos: (0.5, 1.75) | Size: (9.0, 4.95) | Fill: None | Text: 🎯 Target: PGDM Students – ABS 📈 Objective: Improve | Font: Segoe UI, Size: 22.0, Color: 1E293B
+
+--- REF SLIDE 2 ---
+[0] AUTO_SHAPE (1) | Pos: (0.0, 0.0) | Size: (13.33, 1.2) | Fill: RGB(6366F1) | Text:  | 
+[1] TEXT_BOX (17) | Pos: (0.5, 0.3) | Size: (12.0, 0.7) | Fill: None | Text: 🎯 Why This Intervention? | Font: None, Size: 44.0, Color: FFFFFF
+[2] AUTO_SHAPE (1) | Pos: (1.0, 1.8) | Size: (11.3, 5.0) | Fill: RGB(FFFFFF) | Text:  | 
+[3] AUTO_SHAPE (1) | Pos: (1.2, 2.0) | Size: (0.8, 0.8) | Fill: RGB(6366F1) | Text:  | 
+[4] TEXT_BOX (17) | Pos: (1.2, 2.05) | Size: (0.8, 0.8) | Fill: None | Text: 💡 | Font: None, Size: 28.0, Color: FFFFFF
+[5] TEXT_BOX (17) | Pos: (2.15, 1.95) | Size: (10.0, 0.6) | Fill: None | Text: Strategic Rationale | Font: None, Size: 28.0, Color: 6366F1
+[6] TEXT_BOX (17) | Pos: (1.35, 2.9) | Size: (10.6, 3.7) | Fill: None | Text: 📋 PDCC covers basic employability skills🤝 Recruit | Font: None, Size: 22.0, Color: 1E293B
+
+--- GEN SLIDE 2 ---
+[0] AUTO_SHAPE (1) | Pos: (0.0, 0.0) | Size: (10.0, 1.2) | Fill: RGB(1E293B) | Text:  | 
+[1] PLACEHOLDER (14) | Pos: (0.6, 0.15) | Size: (8.8, 0.9) | Fill: None | Text: 🔥 Why This Intervention? 💪 | Font: Segoe UI Semibold, Size: 32.0, Color: FFFFFF
+[2] PLACEHOLDER (14) | Pos: (0.5, 1.75) | Size: (9.0, 4.95) | Fill: None | Text: PDCC covers basic employability skills Recruiters | Font: Segoe UI, Size: 22.0, Color: 1E293B
