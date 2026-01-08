@@ -54,362 +54,322 @@ if 'initialized' not in st.session_state:
 def load_custom_css():
     st.markdown("""
     <style>
-    /* Import Google Fonts */
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+    /* 🍎 macOS Premium UI Design System */
     
-    /* Root Variables */
+    /* Import Inter as fallback for Systems without SF Pro */
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+    
     :root {
-        --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-        --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
-        --success-gradient: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
-        --dark-bg: #0f0f23;
-        --card-bg: rgba(255, 255, 255, 0.05);
-        --glass-bg: rgba(255, 255, 255, 0.08);
-        --text-primary: #ffffff;
-        --text-secondary: #b4b4b4;
-        --border-color: rgba(255, 255, 255, 0.1);
-        --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.1);
-        --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.2);
-        --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.3);
-        --shadow-glow: 0 0 20px rgba(102, 126, 234, 0.3);
+        /* Palette - Apple System Colors */
+        --bg-main: #FFFFFF;
+        --bg-secondary: #F5F5F7;  /* Sidebar & Backgrounds */
+        --accent: #0071E3;        /* IOS Blue */
+        --text-headline: #1D1D1F;
+        --text-body: #86868B;
+        --border-subtle: #D2D2D7; /* Divider lines */
+        --card-shadow: 0 4px 24px rgba(0,0,0,0.04);
+        --hover-bg: rgba(0,0,0,0.04);
     }
-    
-    /* Global Styles */
+
+    /* 1. Global Reset */
     .stApp {
-        background: linear-gradient(135deg, #0f0f23 0%, #1a1a3e 50%, #0f0f23 100%);
-        font-family: 'Inter', sans-serif;
+        background-color: var(--bg-main);
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", sans-serif;
+        color: var(--text-headline);
     }
     
-    /* Hide Streamlit Branding */
-    #MainMenu {visibility: hidden;}
-    footer {visibility: hidden;}
-    header {visibility: hidden;}
+    /* 7. Website Navigation (No Sidebar) */
     
-    /* Main Container */
+    /* Hide Default Streamlit Sidebar */
+    [data-testid="stSidebar"], [data-testid="collapsedControl"] {
+        display: none !important;
+    }
+    
+    /* Maximize Main Content Width */
     .main .block-container {
-        padding-top: 2rem;
-        padding-bottom: 2rem;
-        max-width: 1400px;
+        max-width: 100% !important;
+        padding-top: 1rem !important;
+        padding-left: 2rem !important;
+        padding-right: 2rem !important;
     }
-    
-    /* Hero Section */
-    .hero-section {
-        background: var(--primary-gradient);
-        border-radius: 24px;
-        padding: 3rem 2rem;
-        text-align: center;
+
+    /* Top Navigation Bar Container */
+    .top-nav-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.8rem 2rem;
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border-bottom: 1px solid rgba(0,0,0,0.06);
+        position: sticky;
+        top: 0;
+        z-index: 999;
+        margin-top: -3rem; /* Counteract streamlit padding */
+        margin-left: -2rem;
+        margin-right: -2rem;
         margin-bottom: 2rem;
-        box-shadow: var(--shadow-lg);
-        position: relative;
-        overflow: hidden;
     }
     
-    .hero-section::before {
-        content: '';
-        position: absolute;
-        top: -50%;
-        left: -50%;
-        width: 200%;
-        height: 200%;
-        background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
-        animation: rotate 20s linear infinite;
+    /* Navigation Icons/Links */
+    .nav-link {
+        color: #555;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 0.95rem;
+        padding: 8px 16px;
+        border-radius: 8px;
+        transition: all 0.2s;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
     }
     
-    @keyframes rotate {
-        0% { transform: rotate(0deg); }
-        100% { transform: rotate(360deg); }
+    .nav-link:hover {
+        background: rgba(0,0,0,0.04);
+        color: #000;
     }
     
-    .hero-title {
-        font-family: 'Poppins', sans-serif;
-        font-size: 3.5rem;
-        font-weight: 800;
-        color: white;
+    .nav-link.active {
+        background: rgba(0, 113, 227, 0.08);
+        color: var(--accent);
+        font-weight: 600;
+    }
+    
+    /* Streamlit Buttons as Nav Items */
+    div.stButton.nav-item > button {
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+        color: #444 !important;
+        padding: 0.5rem 1rem !important;
+        font-weight: 500 !important;
+        font-size: 15px !important;
+        margin: 0 !important;
+    }
+    
+    div.stButton.nav-item > button:hover {
+        background: rgba(0,0,0,0.04) !important;
+        color: black !important;
+    }
+    
+    div.stButton.nav-item > button p {
+        font-size: 15px !important; /* Ensure emoji size is consistent */
+    }
+
+    /* Active Nav Item Indicator */
+    div.stButton.nav-item.active > button {
+        color: var(--accent) !important;
+        background: rgba(0, 113, 227, 0.08) !important;
+    }
+
+
+    /* Typography */
+    h1 {
+        font-size: 32px !important;
+        font-weight: 700 !important;
+        letter-spacing: -0.015em;
         margin-bottom: 1rem;
-        text-shadow: 0 4px 12px rgba(0,0,0,0.3);
-        position: relative;
-        z-index: 1;
+        color: var(--text-headline);
     }
     
-    .hero-subtitle {
-        font-size: 1.3rem;
-        color: rgba(255, 255, 255, 0.9);
-        margin-bottom: 0;
-        position: relative;
-        z-index: 1;
+    h2 {
+        font-size: 24px !important;
+        font-weight: 600 !important;
+        letter-spacing: -0.01em;
+        margin-top: 2rem;
+        margin-bottom: 0.8rem;
     }
     
-    /* Glass Card */
-    .glass-card {
-        background: var(--glass-bg);
-        backdrop-filter: blur(10px);
-        -webkit-backdrop-filter: blur(10px);
-        border: 1px solid var(--border-color);
-        border-radius: 20px;
-        padding: 2rem;
-        margin-bottom: 1.5rem;
-        box-shadow: var(--shadow-md);
-        transition: all 0.3s ease;
+    h3 {
+        font-size: 18px !important;
+        font-weight: 600;
+        color: #333;
     }
     
-    .glass-card:hover {
-        transform: translateY(-4px);
-        box-shadow: var(--shadow-lg), var(--shadow-glow);
-        border-color: rgba(102, 126, 234, 0.3);
+    p {
+        font-size: 15px;
+        line-height: 1.5;
+        color: #555;
+    }
+
+    /* 4. Cards - Minimalist White Cards */
+    .glass-card, .feature-card {
+        background: #FFFFFF;
+        border: 1px solid rgba(0,0,0,0.06);
+        border-radius: 12px;
+        padding: 24px;
+        box-shadow: var(--card-shadow);
+        margin-bottom: 20px;
+        transition: transform 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
     }
     
-    /* Feature Cards */
-    .feature-card {
-        background: var(--card-bg);
-        border: 1px solid var(--border-color);
-        border-radius: 16px;
-        padding: 1.5rem;
-        text-align: center;
-        transition: all 0.3s ease;
-        cursor: pointer;
-        height: 100%;
+    .glass-card:hover, .feature-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 32px rgba(0,0,0,0.08); /* Softer, deeper shadow on hover */
+        border-color: rgba(0,0,0,0.08);
     }
-    
-    .feature-card:hover {
-        background: var(--glass-bg);
-        transform: translateY(-8px);
-        box-shadow: var(--shadow-lg);
-        border-color: rgba(102, 126, 234, 0.5);
-    }
-    
+
+    /* Feature Grid Icons */
     .feature-icon {
-        font-size: 3rem;
-        margin-bottom: 1rem;
+        font-size: 32px;
+        margin-bottom: 12px;
         display: block;
     }
     
     .feature-title {
-        font-size: 1.3rem;
+        font-size: 16px;
         font-weight: 600;
-        color: var(--text-primary);
-        margin-bottom: 0.5rem;
+        color: #111;
+        margin-bottom: 6px;
     }
     
     .feature-desc {
-        font-size: 0.95rem;
-        color: var(--text-secondary);
-        line-height: 1.6;
+        font-size: 13px;
+        color: #666;
+        line-height: 1.4;
     }
     
-    /* Buttons */
+    /* 5. Inputs - Clean Apple Inputs */
+    .stTextInput input, .stSelectbox div[data-baseweb="select"] > div, .stTextArea textarea {
+        background-color: #FFFFFF !important;
+        border: 1px solid #D2D2D7 !important; /* System gray border */
+        border-radius: 8px !important;
+        padding: 8px 12px;
+        font-size: 14px;
+        color: #1D1D1F !important;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+    }
+    
+    /* Input Focus */
+    .stTextInput input:focus, .stTextArea textarea:focus {
+        border-color: var(--accent) !important;
+        box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.15) !important;
+        outline: none;
+    }
+
+    /* 6. Buttons - Native Pills */
     .stButton > button {
-        background: var(--primary-gradient);
-        color: white;
-        border: none;
-        border-radius: 12px;
-        padding: 0.75rem 2rem;
-        font-weight: 600;
-        font-size: 1rem;
-        transition: all 0.3s ease;
-        box-shadow: var(--shadow-sm);
-        width: 100%;
+        border-radius: 999px; /* Pill */
+        border: 1px solid #E5E5E5;
+        background: #FFFFFF;
+        color: #1D1D1F;
+        font-weight: 500;
+        font-size: 14px;
+        padding: 6px 16px;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+        transition: all 0.15s ease;
     }
     
     .stButton > button:hover {
-        transform: translateY(-2px);
-        box-shadow: var(--shadow-md), var(--shadow-glow);
+        background: #F5F5F7;
+        border-color: #D2D2D7;
+        color: #000;
     }
     
-    /* Input Fields */
-    .stTextInput > div > div > input,
-    .stTextArea > div > div > textarea,
-    .stSelectbox > div > div > select {
-        background: var(--card-bg);
-        border: 1px solid var(--border-color);
-        border-radius: 12px;
-        color: var(--text-primary);
-        padding: 0.75rem 1rem;
-        font-size: 1rem;
-        transition: all 0.3s ease;
+    /* Primary Button (Blue) */
+    .stButton > button[kind="primary"] {
+        background: var(--accent);
+        color: #FFF;
+        border: 1px solid transparent;
+        box-shadow: 0 2px 4px rgba(0, 113, 227, 0.2);
     }
     
-    .stTextInput > div > div > input:focus,
-    .stTextArea > div > div > textarea:focus,
-    .stSelectbox > div > div > select:focus {
-        border-color: rgba(102, 126, 234, 0.5);
-        box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    .stButton > button[kind="primary"]:hover {
+        background: #0062C4; /* Darker blue */
+        box-shadow: 0 4px 8px rgba(0, 113, 227, 0.3);
+        color: #FFF;
     }
     
-    /* Sidebar */
-    .css-1d391kg, [data-testid="stSidebar"] {
-        background: linear-gradient(180deg, #1a1a3e 0%, #0f0f23 100%);
-    }
-    
-    .sidebar-content {
-        padding: 1rem;
-    }
-    
-    .nav-button {
-        background: var(--card-bg);
-        border: 1px solid var(--border-color);
-        border-radius: 12px;
-        padding: 1rem;
-        margin-bottom: 0.75rem;
-        cursor: pointer;
-        transition: all 0.3s ease;
-        display: flex;
-        align-items: center;
-        gap: 0.75rem;
-    }
-    
-    .nav-button:hover {
-        background: var(--glass-bg);
-        border-color: rgba(102, 126, 234, 0.5);
-        transform: translateX(4px);
-    }
-    
-    .nav-button.active {
-        background: var(--primary-gradient);
-        border-color: transparent;
-    }
-    
-    /* File Uploader */
-    .stFileUploader {
-        background: var(--card-bg);
-        border: 2px dashed var(--border-color);
+    /* Hero Section - Clean */
+    .hero-section {
+        background: #FBFBFD; /* Very subtle warm gray */
         border-radius: 16px;
-        padding: 2rem;
-        transition: all 0.3s ease;
+        padding: 48px 24px;
+        text-align: center;
+        border: 1px solid rgba(0,0,0,0.04);
+        margin-bottom: 32px;
     }
     
-    .stFileUploader:hover {
-        border-color: rgba(102, 126, 234, 0.5);
-        background: var(--glass-bg);
-    }
-    
-    /* Progress Bar */
-    .stProgress > div > div > div {
-        background: var(--primary-gradient);
-        border-radius: 10px;
-    }
-    
-    /* Tabs */
-    .stTabs [data-baseweb="tab-list"] {
-        gap: 1rem;
-        background: transparent;
-    }
-    
-    .stTabs [data-baseweb="tab"] {
-        background: var(--card-bg);
-        border: 1px solid var(--border-color);
-        border-radius: 12px;
-        padding: 0.75rem 1.5rem;
-        color: var(--text-secondary);
-        font-weight: 500;
-    }
-    
-    .stTabs [aria-selected="true"] {
-        background: var(--primary-gradient);
-        color: white;
-        border-color: transparent;
-    }
-    
-    /* Success/Error Messages */
-    .stSuccess, .stError, .stWarning, .stInfo {
-        border-radius: 12px;
-        padding: 1rem;
-        border: none;
-    }
-    
-    /* Metrics */
-    [data-testid="stMetricValue"] {
-        font-size: 2rem;
-        font-weight: 700;
-        background: var(--primary-gradient);
+    .hero-title {
+        font-size: 42px;
+        letter-spacing: -0.02em;
+        background: linear-gradient(135deg, #1D1D1F 0%, #444 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
-        background-clip: text;
+        margin-bottom: 8px;
+    }
+
+
+
+
+    /* Utilities & Animations */
+    .fade-in {
+        animation: fadeIn 0.5s ease-out forwards;
+        opacity: 0;
     }
     
-    /* Expander */
-    .streamlit-expanderHeader {
-        background: var(--card-bg);
-        border: 1px solid var(--border-color);
-        border-radius: 12px;
-        padding: 1rem;
-        font-weight: 600;
-    }
-    
-    /* Download Button */
-    .download-button {
-        background: var(--success-gradient);
-        color: white;
-        border: none;
-        border-radius: 12px;
-        padding: 1rem 2rem;
-        font-weight: 600;
-        font-size: 1.1rem;
-        text-align: center;
-        text-decoration: none;
-        display: inline-block;
-        transition: all 0.3s ease;
-        box-shadow: var(--shadow-md);
-    }
-    
-    .download-button:hover {
-        transform: translateY(-2px);
-        box-shadow: var(--shadow-lg);
-    }
-    
-    /* Animations */
     @keyframes fadeIn {
-        from { opacity: 0; transform: translateY(20px); }
+        from { opacity: 0; transform: translateY(10px); }
         to { opacity: 1; transform: translateY(0); }
     }
     
+    .download-button {
+        display: inline-block;
+        background: var(--accent-blue);
+        color: white !important;
+        text-decoration: none;
+        padding: 0.6rem 1.5rem;
+        border-radius: 999px;
+        font-weight: 500;
+        margin-top: 1rem;
+        transition: all 0.2s;
+        box-shadow: 0 4px 12px rgba(10, 132, 255, 0.3);
+    }
+    
+    .download-button:hover {
+        background: #0071e3;
+        transform: scale(1.02);
+        box-shadow: 0 6px 16px rgba(10, 132, 255, 0.4);
+    }
+
+    /* Utilities */
     .fade-in {
-        animation: fadeIn 0.6s ease-out;
+        animation: fadeIn 0.4s ease-out forwards;
+        opacity: 0;
     }
     
-    @keyframes pulse {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.7; }
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
     }
     
-    .pulse {
-        animation: pulse 2s ease-in-out infinite;
+    .download-button {
+        display: inline-block;
+        background: var(--accent);
+        color: white !important;
+        text-decoration: none;
+        padding: 10px 24px;
+        border-radius: 999px;
+        font-weight: 500;
+        margin-top: 16px;
+        transition: all 0.2s;
+        box-shadow: 0 2px 5px rgba(0, 113, 227, 0.3);
     }
     
-    /* Scrollbar */
-    ::-webkit-scrollbar {
-        width: 10px;
-        height: 10px;
+    .download-button:hover {
+        background: #0062C4;
+        box-shadow: 0 4px 8px rgba(0, 113, 227, 0.4);
+        transform: translateY(-1px);
     }
-    
-    ::-webkit-scrollbar-track {
-        background: var(--dark-bg);
-    }
-    
-    ::-webkit-scrollbar-thumb {
-        background: var(--primary-gradient);
-        border-radius: 10px;
-    }
-    
-    ::-webkit-scrollbar-thumb:hover {
-        background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
-    }
-    
-    /* Responsive */
-    @media (max-width: 768px) {
-        .hero-title {
-            font-size: 2rem;
-        }
-        
-        .hero-subtitle {
-            font-size: 1rem;
-        }
-        
-        .glass-card {
-            padding: 1.5rem;
-        }
-    }
+
     </style>
     """, unsafe_allow_html=True)
+    
+
+    
+
 
 # Load custom CSS
 load_custom_css()
@@ -422,73 +382,60 @@ def get_download_link(file_path, filename):
     b64 = base64.b64encode(data).decode()
     return f'<a href="data:application/vnd.openxmlformats-officedocument.presentationml.presentation;base64,{b64}" download="{filename}" class="download-button">📥 Download Presentation</a>'
 
-# Sidebar Navigation
-with st.sidebar:
-    st.markdown('<div class="sidebar-content">', unsafe_allow_html=True)
+# Top Navigation System
+def render_top_nav():
+    st.markdown('<div style="margin-bottom: 2rem;"></div>', unsafe_allow_html=True)
     
-    # Logo and Title
-    st.markdown("""
-        <div style="text-align: center; padding: 1rem 0 2rem 0;">
-            <div style="font-size: 3rem; margin-bottom: 0.5rem;">🎨</div>
-            <div style="font-size: 1.5rem; font-weight: 700; background: var(--primary-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
-                AI PPT Generator
-            </div>
+    # Layout: Logo (2) | Nav Items (9) | Settings (1)
+    col_logo, col_nav, col_settings = st.columns([1.5, 9, 1])
+    
+    with col_logo:
+        st.markdown(f"""
+        <div style="display: flex; align-items: center; gap: 8px; cursor: pointer;" onclick="window.parent.postMessage({{type: 'streamlit:setComponentValue', value: 'home'}}, '*')">
+            <div style="font-size: 24px;">🎨</div>
+            <div style="font-weight: 700; font-size: 16px; color: var(--text-headline); white-space: nowrap;">PPT Gen</div>
         </div>
-    """, unsafe_allow_html=True)
-    
-    # Navigation
-    st.markdown("### 🧭 Navigation")
-    
-    pages = {
-        '🏠 Home': 'home',
-        '✨ Create New': 'create',
-        '📥 Import': 'import',
-        '🔄 Update PPT': 'update',
-        '🎯 Prompt Studio': 'prompt',
-        '🔍 Research': 'research',
-        '📊 Charts': 'charts',
-        '📚 Templates': 'templates',
-        '🌐 Languages': 'language',
-        '🎤 Audio': 'audio',
-        '⚙️ Settings': 'settings'
-    }
-    
-    for label, page_id in pages.items():
-        if st.button(label, key=f"nav_{page_id}", use_container_width=True):
-            st.session_state.current_page = page_id
-            st.rerun()
-    
-    st.markdown("---")
-    
-    # Quick Stats
-    st.markdown("### 📊 Quick Stats")
-    try:
-        history = st.session_state.db.get_history(limit=100)
-    except:
-        history = []
-    
-    col1, col2 = st.columns(2)
-    with col1:
-        st.metric("Total PPTs", len(history))
-    with col2:
-        try:
-            templates = st.session_state.db.get_templates()
-        except:
-            templates = []
-        st.metric("Templates", len(templates))
-    
-    st.markdown("---")
-    
-    # API Status
-    if st.session_state.api_key:
-        st.success("✅ API Connected")
-    else:
-        st.error("❌ API Key Missing")
-        if st.button("🔑 Set API Key", use_container_width=True):
+        """, unsafe_allow_html=True)
+
+    with col_nav:
+        # Define clean nav structure
+        nav_items = [
+            ("🏠 Home", "home"),
+            ("✨ Create", "create"),
+            ("📚 Templates", "templates"),
+            ("📥 Import", "import"),
+            ("🔄 Update", "update"),
+            ("📊 Charts", "charts"),
+            ("🎤 Audio", "audio"),
+            ("🌐 Langs", "language")
+        ]
+        
+        # Create columns for nav items
+        cols = st.columns(len(nav_items))
+        
+        for i, (label, page) in enumerate(nav_items):
+            with cols[i]:
+                # Visual highlight for active page
+                is_active = st.session_state.current_page == page
+                if st.button(label, key=f"top_nav_{page}", use_container_width=True, type="primary" if is_active else "secondary"):
+                    st.session_state.current_page = page
+                    st.rerun()
+
+    with col_settings:
+        is_active = st.session_state.current_page == 'settings'
+        if st.button("⚙️", key="top_nav_settings", type="primary" if is_active else "secondary"):
             st.session_state.current_page = 'settings'
             st.rerun()
-    
-    st.markdown('</div>', unsafe_allow_html=True)
+
+    st.markdown("---")
+
+# Render Navigation
+render_top_nav()
+
+# API Status (Compact)
+if not st.session_state.api_key:
+    st.warning("⚠️ API Key Missing. Go to Settings to configure.")
+
 
 # Main Content Area
 def show_home():
@@ -597,39 +544,36 @@ def show_home():
             </div>
         """, unsafe_allow_html=True)
     
-    # Quick Start
-    st.markdown("<br><br>", unsafe_allow_html=True)
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
-    st.markdown("## 🚀 Quick Start")
+    # Quick Start - Clean Action Area
+    st.markdown('<div class="glass-card fade-in" style="margin-top: 2rem;">', unsafe_allow_html=True)
     
-    col1, col2 = st.columns([2, 1])
+    col1, col2 = st.columns([1, 1])
     
     with col1:
-        st.markdown("""
-        **Get started in 3 simple steps:**
-        
-        1. 🔑 **Set your API key** in Settings (one-time setup)
-        2. ✨ **Choose Create New** or Upload existing PPT
-        3. 🎨 **Let AI work its magic** and download your presentation!
-        
-        No design skills needed. No hours of work. Just beautiful presentations, instantly.
-        """)
-    
-    with col2:
-        if st.button("🚀 Create Your First PPT", use_container_width=True, type="primary"):
+        st.markdown("### 🚀 Ready to create?")
+        st.markdown("Generate your first AI presentation in seconds.")
+        if st.button("✨ Start Creating", use_container_width=True, type="primary"):
             st.session_state.current_page = 'create'
             st.rerun()
-        
-        if st.button("📤 Upload & Enhance", use_container_width=True):
+            
+    with col2:
+        st.markdown("### 📤 Have a PPT?")
+        st.markdown("Improve existing slides with AI enhancements.")
+        if st.button("🔄 Enhance PPT", use_container_width=True):
             st.session_state.current_page = 'update'
             st.rerun()
     
     st.markdown('</div>', unsafe_allow_html=True)
     
     # Recent Generations
+    try:
+        history = st.session_state.db.get_history(limit=5)
+    except:
+        history = []
+        
     if history:
         st.markdown("<br>", unsafe_allow_html=True)
-        st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+        st.markdown("<br>", unsafe_allow_html=True)
         st.markdown("## 📜 Recent Generations")
         
         for item in history[:5]:
@@ -642,7 +586,7 @@ def show_home():
                 with col3:
                     st.write(f"**Emojis:** {item['emoji_level']}")
         
-        st.markdown('</div>', unsafe_allow_html=True)
+
 
 # Import other page functions
 from web_pages.create_page import show_create_page

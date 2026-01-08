@@ -12,10 +12,9 @@ import time
 def show_create_page():
     """Create new presentation page"""
     
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # Header
     st.markdown("## ✨ Create New Presentation")
     st.markdown("Generate a complete presentation from your topic using AI")
-    st.markdown('</div>', unsafe_allow_html=True)
     
     # Check API key
     if not st.session_state.api_key:
@@ -26,8 +25,6 @@ def show_create_page():
         return
     
     # Main form
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
-    
     # Topic input with suggestions
     col1, col2 = st.columns([3, 1])
     
@@ -171,7 +168,7 @@ def show_create_page():
             
 
     
-    st.markdown('</div>', unsafe_allow_html=True)
+
     
     # Generate button
     st.markdown("<br>", unsafe_allow_html=True)

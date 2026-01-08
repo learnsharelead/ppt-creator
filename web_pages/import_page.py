@@ -9,10 +9,9 @@ import os
 def show_import_page():
     """Import and convert documents page"""
     
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # Header
     st.markdown("## 📥 Import & Convert")
     st.markdown("Transform documents, URLs, and existing content into presentations")
-    st.markdown('</div>', unsafe_allow_html=True)
     
     # Import options tabs
     tab1, tab2, tab3 = st.tabs(["📄 Document", "🌐 URL", "📋 Paste Text"])
@@ -30,7 +29,6 @@ def show_import_page():
 def show_document_import():
     """Document import section"""
     
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
     st.markdown("### 📄 Import Document")
     st.markdown("Upload PDF, Word, or text files")
     
@@ -54,7 +52,7 @@ def show_document_import():
         
         with col2:
             include_images = st.checkbox("Generate AI images", value=False)
-            include_notes = st.checkbox("Generate speaker notes", value=True)
+            include_notes = st.checkbox("Generate speaker notes", value=True, key="doc_notes")
         
         if st.button("🚀 Convert to Presentation", type="primary", use_container_width=True):
             with st.spinner("Converting document..."):
@@ -103,13 +101,12 @@ def show_document_import():
                 except Exception as e:
                     st.error(f"❌ Error: {e}")
     
-    st.markdown('</div>', unsafe_allow_html=True)
+
 
 
 def show_url_import():
     """URL import section"""
     
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
     st.markdown("### 🌐 Import from URL")
     st.markdown("Convert any webpage into a presentation")
     
@@ -167,13 +164,12 @@ def show_url_import():
             except Exception as e:
                 st.error(f"❌ Error: {e}")
     
-    st.markdown('</div>', unsafe_allow_html=True)
+
 
 
 def show_text_import():
     """Text paste import section"""
     
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
     st.markdown("### 📋 Paste Content")
     st.markdown("Paste text, notes, or outline to convert")
     
@@ -204,7 +200,7 @@ The AI will structure it into a presentation."""
             "Content Type",
             ["Auto-detect", "Outline", "Notes", "Article", "Bullet Points"]
         )
-        generate_notes = st.checkbox("Generate speaker notes", value=True)
+        generate_notes = st.checkbox("Generate speaker notes", value=True, key="text_notes")
     
     if text_content and st.button("🔄 Convert to Presentation", type="primary", use_container_width=True):
         with st.spinner("Converting text..."):
@@ -259,4 +255,4 @@ Return as JSON:
             except Exception as e:
                 st.error(f"❌ Error: {e}")
     
-    st.markdown('</div>', unsafe_allow_html=True)
+

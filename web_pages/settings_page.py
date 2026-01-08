@@ -8,13 +8,12 @@ from pathlib import Path
 def show_settings_page():
     """Settings and configuration page"""
     
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # Header
     st.markdown("## ⚙️ Settings")
     st.markdown("Configure your AI PowerPoint Generator")
-    st.markdown('</div>', unsafe_allow_html=True)
     
     # API Key Section
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # API Key Section
     st.markdown("### 🔑 API Configuration")
     
     st.markdown("""
@@ -59,10 +58,10 @@ def show_settings_page():
     else:
         st.warning("⚠️ No API key set. Some features will be disabled.")
     
-    st.markdown('</div>', unsafe_allow_html=True)
+
     
     # Default Settings
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # Default Settings
     st.markdown("### 🎨 Default Preferences")
     
     col1, col2 = st.columns(2)
@@ -102,10 +101,10 @@ def show_settings_page():
         st.session_state.db.save_setting('default_emoji', default_emoji)
         st.success("✅ Preferences saved!")
     
-    st.markdown('</div>', unsafe_allow_html=True)
+
     
     # Output Settings
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # Output Settings
     st.markdown("### 📁 Output Settings")
     
     col1, col2 = st.columns(2)
@@ -140,10 +139,10 @@ def show_settings_page():
             help="Save history of all generated presentations"
         )
     
-    st.markdown('</div>', unsafe_allow_html=True)
+
     
     # Advanced Settings
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # Advanced Settings
     st.markdown("### 🔧 Advanced Settings")
     
     with st.expander("AI Model Settings"):
@@ -186,10 +185,10 @@ def show_settings_page():
                 help="Process multiple slides simultaneously (experimental)"
             )
     
-    st.markdown('</div>', unsafe_allow_html=True)
+
     
     # Data Management
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # Data Management
     st.markdown("### 🗄️ Data Management")
     
     col1, col2, col3 = st.columns(3)
@@ -207,10 +206,10 @@ def show_settings_page():
         if st.button("📥 Import Settings", use_container_width=True):
             st.info("Settings import feature coming soon!")
     
-    st.markdown('</div>', unsafe_allow_html=True)
+
     
     # About Section
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # About Section
     st.markdown("### ℹ️ About")
     
     col1, col2 = st.columns(2)
@@ -238,4 +237,4 @@ def show_settings_page():
         - [⭐ Star on GitHub](https://github.com/yourusername/ppt-creator)
         """)
     
-    st.markdown('</div>', unsafe_allow_html=True)
+

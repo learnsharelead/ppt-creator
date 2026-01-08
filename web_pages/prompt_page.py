@@ -7,13 +7,12 @@ from core.prompt_engine import PromptEngine
 def show_prompt_page():
     """Prompt engineering studio page"""
     
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # Header
     st.markdown("## 🎯 Prompt Studio")
     st.markdown("Craft the perfect prompt for your presentation")
-    st.markdown('</div>', unsafe_allow_html=True)
     
     # Template selection
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # Template selection
     st.markdown("### 📋 Choose a Template")
     
     templates = st.session_state.prompt_engine.get_templates()
@@ -27,10 +26,10 @@ def show_prompt_page():
             if st.button(f"📄 {template_name}", key=f"template_{idx}", use_container_width=True):
                 st.session_state.selected_template = template_name
     
-    st.markdown('</div>', unsafe_allow_html=True)
+
     
     # Prompt builder
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # Prompt builder
     st.markdown("### ✍️ Build Your Prompt")
     
     selected_template = st.session_state.get('selected_template', 'Business Presentation')
@@ -117,10 +116,10 @@ def show_prompt_page():
                 st.session_state.prompt_topic = st.session_state.built_prompt
                 st.rerun()
     
-    st.markdown('</div>', unsafe_allow_html=True)
+
     
     # Tips
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # Tips
     st.markdown("### 💡 Prompt Engineering Tips")
     
     col1, col2 = st.columns(2)
@@ -145,4 +144,4 @@ def show_prompt_page():
         - Use unclear language
         """)
     
-    st.markdown('</div>', unsafe_allow_html=True)
+

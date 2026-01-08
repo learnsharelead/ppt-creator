@@ -9,10 +9,9 @@ import time
 def show_research_page():
     """Research assistant page"""
     
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # Header
     st.markdown("## 🔍 AI Research Assistant")
     st.markdown("Get latest facts, statistics, and insights for your topic")
-    st.markdown('</div>', unsafe_allow_html=True)
     
     # Check API key
     if not st.session_state.api_key:
@@ -23,7 +22,7 @@ def show_research_page():
         return
     
     # Research form
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # Research form
     st.markdown("### 📝 Research Topic")
     
     col1, col2 = st.columns([3, 1])
@@ -56,7 +55,7 @@ def show_research_page():
             include_sources = st.checkbox("Include Sources", value=True)
             recent_only = st.checkbox("Recent Data Only (2023+)", value=True)
     
-    st.markdown('</div>', unsafe_allow_html=True)
+
     
     # Research button
     col1, col2, col3 = st.columns([1, 2, 1])
@@ -70,7 +69,6 @@ def show_research_page():
     
     # Research process
     if research_btn and topic:
-        st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
         st.markdown("### 🔄 Researching...")
         
         progress_bar = st.progress(0)
@@ -110,10 +108,10 @@ def show_research_page():
             
             st.session_state.research_results = results
             
-            st.markdown('</div>', unsafe_allow_html=True)
+            st.session_state.research_results = results
             
             # Display results
-            st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+            # Display results
             st.markdown("### 📊 Research Results")
             
             # Summary
@@ -168,17 +166,15 @@ def show_research_page():
                     st.session_state.research_data = results
                     st.rerun()
             
-            st.markdown('</div>', unsafe_allow_html=True)
+
             
         except Exception as e:
             st.error(f"❌ Error: {str(e)}")
             st.exception(e)
     
     # Research history
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # Research history
     st.markdown("### 📜 Recent Research")
     
     # Placeholder for research history
     st.info("Your recent research topics will appear here")
-    
-    st.markdown('</div>', unsafe_allow_html=True)

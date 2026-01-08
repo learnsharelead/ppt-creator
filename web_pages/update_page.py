@@ -12,10 +12,9 @@ import time
 def show_update_page():
     """Update existing PPT page"""
     
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # Header
     st.markdown("## 🔄 Update Existing Presentation")
     st.markdown("Upload your PowerPoint and let AI make it awesome!")
-    st.markdown('</div>', unsafe_allow_html=True)
     
     # Check API key
     if not st.session_state.api_key:
@@ -26,7 +25,7 @@ def show_update_page():
         return
     
     # File upload
-    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+    # File upload
     st.markdown("### 📤 Upload Your Presentation")
     
     uploaded_file = st.file_uploader(
@@ -169,7 +168,7 @@ def show_update_page():
                     st.error(f"❌ Error analyzing file: {str(e)}")
                     st.exception(e)
         
-        st.markdown('</div>', unsafe_allow_html=True)
+
         
         # Enhance button
         st.markdown("<br>", unsafe_allow_html=True)
@@ -184,7 +183,6 @@ def show_update_page():
         
         # Enhancement process
         if enhance_btn:
-            st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
             st.markdown("### 🎨 Enhancing Your Presentation...")
             
             progress_bar = st.progress(0)
@@ -223,10 +221,10 @@ def show_update_page():
                     progress_bar.progress(100)
                     status_text.text("✅ Complete!")
                     
-                    st.markdown('</div>', unsafe_allow_html=True)
+
                     
                     # Success
-                    st.markdown('<div class="glass-card fade-in">', unsafe_allow_html=True)
+                    # Success
                     st.success("🎉 Your presentation has been transformed to PREMIUM quality!")
                     
                     col1, col2 = st.columns(2)
@@ -256,7 +254,7 @@ def show_update_page():
                         if st.button("📂 Open File Location", use_container_width=True):
                             os.startfile(Path(saved_path).parent)
                     
-                    st.markdown('</div>', unsafe_allow_html=True)
+
                 
                 else:
                     # Use standard PPTUpdater
